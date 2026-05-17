@@ -1,0 +1,8 @@
+{
+  "name": "NodeDroid",
+  "description": "A powerful mobile-optimized Node.js IDE with building terminal, file manager, and AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
